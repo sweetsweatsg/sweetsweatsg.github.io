@@ -1,7 +1,7 @@
-sabre women senior: 549 fencers ranked, 10 from Singapore
+sabre women senior: 558 fencers ranked, 11 from Singapore
 sabre women junior: 513 fencers ranked, 12 from Singapore
 sabre women cadet: 293 fencers ranked, 8 from Singapore
-sabre men senior: 701 fencers ranked, 11 from Singapore
+sabre men senior: 712 fencers ranked, 13 from Singapore
 sabre men junior: 596 fencers ranked, 14 from Singapore
 sabre men cadet: 311 fencers ranked, 12 from Singapore
 foil women senior: 616 fencers ranked, 12 from Singapore
@@ -10,22 +10,22 @@ foil women cadet: 278 fencers ranked, 12 from Singapore
 foil men senior: 800 fencers ranked, 17 from Singapore
 foil men junior: 611 fencers ranked, 13 from Singapore
 foil men cadet: 314 fencers ranked, 12 from Singapore
-epee women senior: 878 fencers ranked, 12 from Singapore
+epee women senior: 862 fencers ranked, 13 from Singapore
 epee women junior: 635 fencers ranked, 13 from Singapore
 epee women cadet: 338 fencers ranked, 8 from Singapore
-epee men senior: 1057 fencers ranked, 14 from Singapore
+epee men senior: 1061 fencers ranked, 15 from Singapore
 epee men junior: 740 fencers ranked, 18 from Singapore
 epee men cadet: 333 fencers ranked, 15 from Singapore
 
-=== SUMMARY: 162 matched automatically or manually, 1 need your review, 445 have no FIE match ===
+=== SUMMARY: 161 matched automatically or manually, 1 need your review, 446 have no FIE match ===
 
 === MATCHED (check a few by eye) ===
-epee-men-10: Chan Jin Kai  ->  CHAN Jin Kai (FIE 69738)  auto  ranks {'S': [1041, 0.0, 1057]}
-epee-men-100: Sito Jian Tong  ->  SITO Jian Tong (FIE 49018)  auto  ranks {'S': [150, 9.875, 1057]}
-epee-men-103: Sun Cevin Qi  ->  SUN QI Cevin (FIE 59016)  auto  ranks {'S': [473, 0.875, 1057]}
+epee-men-10: Chan Jin Kai  ->  CHAN Jin Kai (FIE 69738)  auto  ranks {'S': [1050, 0.0, 1061]}
+epee-men-100: Sito Jian Tong  ->  SITO Jian Tong (FIE 49018)  auto  ranks {'S': [143, 10.375, 1061]}
+epee-men-103: Sun Cevin Qi  ->  SUN QI Cevin (FIE 59016)  auto  ranks {'S': [508, 0.625, 1061]}
 epee-men-1075: Wang Lucas Hao Bo  ->  WANG Lucas Hao Bo (FIE 71111)  auto  ranks {'J': [393, 1.0, 740], 'C': [82, 6.0, 333]}
 epee-men-1081: Chan Brian Yik How  ->  CHAN Brian Yik How (FIE 67872)  auto  ranks {'J': [621, 0.0, 740], 'C': [94, 5.0, 333]}
-epee-men-1112: Lee Cayden Kai Reng  ->  LEE Cayden Kai Reng (FIE 64674)  auto  ranks {'J': [551, 0.0, 740]}
+epee-men-1112: Lee Cayden Kai Reng  ->  LEE Cayden Kai Reng (FIE 64674)  auto  ranks {'S': [613, 0.25, 1061], 'J': [551, 0.0, 740]}
 epee-men-1253: Zhang Max Mahe  ->  ZHANG Mahe Max (FIE 71114)  auto  ranks {'C': [245, 0.25, 333]}
 epee-men-1256: Tan Ozil Ziggy Yi Hao  ->  TAN Ozil Ziggy Yi Hao (FIE 71166)  auto  ranks {'C': [168, 2.0, 333]}
 epee-men-1257: Chan Kaiser  ->  CHAN Kaiser (FIE 71164)  auto  ranks {'C': [215, 0.5, 333]}
@@ -39,48 +39,47 @@ epee-men-1551: Sim Ryan Yi Kai  ->  SIM Ryan Yi Kai (FIE 71123)  auto  ranks {'C
 epee-men-1571: Lee Cato Jin Heng  ->  LEE Cato Jin Heng (FIE 71273)  auto  ranks {'C': [287, 0.0, 333]}
 epee-men-1663: Chan Nathaniel En Wei  ->  CHAN Nathaniel En Wei (FIE 71170)  auto  ranks {'J': [282, 2.25, 740], 'C': [139, 3.0, 333]}
 epee-men-1691: Wong Lucas Chi Yin  ->  WONG Lucas Chi Yin  (FIE 72207)  auto  ranks {'C': [306, 0.0, 333]}
-epee-men-18: Cheong Jefferson Jia Hui  ->  CHEONG Jefferson Jia Hui (FIE 36844)  auto  ranks {'S': [955, 0.0, 1057]}
-epee-men-25: Chong Wei Hng  ->  CHONG Wei Hng (FIE 60083)  auto  ranks {'S': [978, 0.0, 1057]}
+epee-men-18: Cheong Jefferson Jia Hui  ->  CHEONG Jefferson Jia Hui (FIE 36844)  auto  ranks {'S': [937, 0.0, 1061]}
+epee-men-25: Chong Wei Hng  ->  CHONG Wei Hng (FIE 60083)  auto  ranks {'S': [996, 0.0, 1061]}
 epee-men-492: Pang Matthew Alexander Rui-Shen  ->  PANG Matthew Alexander Rui-Shen (FIE 54920)  auto  ranks {'J': [389, 1.0, 740]}
-epee-men-53: Lee Samson Mun Hou  ->  LEE Samson Mun Hou (FIE 18264)  auto  ranks {'S': [580, 0.375, 1057]}
-epee-men-54: Lee Simon Renjie  ->  LEE Simon Renjie (FIE 45699)  auto  ranks {'S': [169, 8.0, 1057]}
-epee-men-580: Nua Azanius Hong Wen  ->  NUA Azanius (FIE 64130)  auto  ranks {'S': [635, 0.25, 1057], 'J': [249, 3.0, 740]}
+epee-men-53: Lee Samson Mun Hou  ->  LEE Samson Mun Hou (FIE 18264)  auto  ranks {'S': [585, 0.375, 1061]}
+epee-men-54: Lee Simon Renjie  ->  LEE Simon Renjie (FIE 45699)  auto  ranks {'S': [171, 8.0, 1061]}
+epee-men-580: Nua Azanius Hong Wen  ->  NUA Azanius (FIE 64130)  auto  ranks {'S': [644, 0.25, 1061], 'J': [249, 3.0, 740]}
 epee-men-581: Choong Javian Josh  ->  CHOONG Javian Josh (FIE 55893)  auto  ranks {'J': [373, 1.0, 740]}
 epee-men-584: Lim Jonas Yet Thye  ->  LIM Jonas Yet Thye (FIE 55892)  auto  ranks {'J': [617, 0.0, 740]}
-epee-men-585: Lee Benjamin Shijie  ->  LEE Benjamin Shijie (FIE 60950)  auto  ranks {'S': [859, 0.0, 1057], 'J': [243, 3.25, 740]}
+epee-men-585: Lee Benjamin Shijie  ->  LEE Benjamin Shijie (FIE 60950)  auto  ranks {'S': [868, 0.0, 1061], 'J': [243, 3.25, 740]}
 epee-men-612: Kok Kayden Zi Ming  ->  KOK Kayden Zi Ming (FIE 63773)  auto  ranks {'J': [234, 4.0, 740]}
 epee-men-680: Lau David Jia Yang  ->  LAU Jia Yang David (FIE 61368)  auto  ranks {'J': [486, 0.25, 740]}
-epee-men-722: Yang Zhixing  ->  YANG Zhixing (FIE 64101)  auto  ranks {'S': [1001, 0.0, 1057], 'J': [132, 9.0, 740]}
+epee-men-722: Yang Zhixing  ->  YANG Zhixing (FIE 64101)  auto  ranks {'S': [1020, 0.0, 1061], 'J': [132, 9.0, 740]}
 epee-men-727: Wong Mika Jung Kay  ->  WONG Mika Jung Kay (FIE 62331)  auto  ranks {'J': [280, 2.25, 740]}
 epee-men-755: Wu Zelong  ->  WU Zelong (FIE 62890)  auto  ranks {'J': [625, 0.0, 740]}
-epee-men-80: Ong Azfar Luqman  ->  ONG Azfar Luqman (FIE 54915)  auto  ranks {'S': [242, 5.0, 1057]}
+epee-men-80: Ong Azfar Luqman  ->  ONG Azfar Luqman (FIE 54915)  auto  ranks {'S': [240, 5.0, 1061]}
 epee-men-836: Koo Aiden Zheng Tze  ->  KOO Aiden (FIE 64121)  auto  ranks {'J': [239, 3.5, 740]}
-epee-men-84: Puah Zee Cher  ->  PUAH Zee Cher (FIE 58351)  auto  ranks {'S': [163, 8.625, 1057]}
+epee-men-84: Puah Zee Cher  ->  PUAH Zee Cher (FIE 58351)  auto  ranks {'S': [158, 8.875, 1061]}
 epee-men-891: Chua Immanuel Jun Yi  ->  CHUA Immanuel Jun Yi (FIE 64673)  auto  ranks {'J': [150, 7.25, 740]}
-epee-men-94: Shee Tim Zhe Guang  ->  SHEE Tim Zhe Guang (FIE 51788)  auto  ranks {'S': [637, 0.25, 1057]}
+epee-men-94: Shee Tim Zhe Guang  ->  SHEE Tim Zhe Guang (FIE 51788)  auto  ranks {'S': [648, 0.25, 1061]}
 epee-men-947: Tham Ethan Yu Kip  ->  THAM Ethan Yu Kip (FIE 68027)  auto  ranks {'J': [377, 1.0, 740]}
-epee-men-97: Sheum Bron Han Shen  ->  SHEUM Bron (FIE 43142)  auto  ranks {'S': [995, 0.0, 1057]}
+epee-men-97: Sheum Bron Han Shen  ->  SHEUM Bron (FIE 43142)  auto  ranks {'S': [1015, 0.0, 1061]}
 epee-women-1095: Kok Valarie Jing Xuan  ->  KOK Valarie Jing Xuan (FIE 71140)  auto  ranks {'J': [325, 2.0, 635], 'C': [284, 0.0, 338]}
-epee-women-1327: Wat Chok Weng  ->  WAT Chok Weng (FIE 65998)  auto  ranks {'J': [68, 20.5, 635]}
+epee-women-1327: Wat Chok Weng  ->  WAT Chok Weng (FIE 65998)  auto  ranks {'S': [737, 0.0, 862], 'J': [68, 20.5, 635]}
 epee-women-1337: Chua Hannah Shu En  ->  CHUA Hannah Shu En (FIE 71169)  auto  ranks {'J': [532, 0.0, 635], 'C': [283, 0.0, 338]}
 epee-women-1339: Onn Megan Yun Xin  ->  ONN  Megan Yun Xin  (FIE 72204)  auto  ranks {'J': [621, 0.0, 635], 'C': [321, 0.0, 338]}
 epee-women-1490: Lok Huien  ->  LOK  Huien (FIE 67984)  auto  ranks {'J': [298, 2.0, 635], 'C': [148, 2.5, 338]}
 epee-women-1620: Koh Summer Meiying  ->  KOH Summer Meiying (FIE 71110)  auto  ranks {'J': [415, 0.25, 635], 'C': [198, 2.0, 338]}
 epee-women-1624: Yang Claire Kai Ting  ->  YANG Claire Kai Ting (FIE 71139)  auto  ranks {'J': [530, 0.0, 635], 'C': [147, 3.0, 338]}
-epee-women-302: Abdul Rahman Kiria Tikanah  ->  ABDUL RAHMAN Kiria Tikanah (FIE 35271)  auto  ranks {'S': [109, 15.375, 878]}
-epee-women-307: Choong Zi Cheng  ->  CHOONG Zi Cheng (FIE 54317)  auto  ranks {'S': [553, 0.25, 878]}
-epee-women-327: Lee Michelle Chuan Ling  ->  LEE Chuan Ling Michelle (FIE 56202)  auto  ranks {'S': [796, 0.0, 878]}
-epee-women-333: Lim Cheryl  ->  LIM Cheryl (FIE 22920)  auto  ranks {'S': [712, 0.0, 878]}
-epee-women-338: Nor Anuar Filzah Hidayah Binte  ->  NOR ANUAR Filzah Hidayah Binte (FIE 49968)  auto  ranks {'S': [383, 1.125, 878]}
-epee-women-357: Tan Esther  ->  TAN Esther (FIE 54909)  auto  ranks {'S': [164, 9.0, 878]}
-epee-women-388: Koh Elle Meihui  ->  KOH Elle Meihui (FIE 54369)  auto  ranks {'S': [65, 27.75, 878], 'J': [1, 125.0, 635]}
-epee-women-522: Seah Denise Ning Yi  ->  SEAH Denise Ning Yi (FIE 58318)  auto  ranks {'S': [585, 0.0, 878]}
-epee-women-526: Lounis Mariem Maya  ->  LOUNIS Mariem Maya (FIE 57699)  auto  ranks {'S': [822, 0.0, 878], 'J': [195, 4.5, 635]}
-epee-women-591: Lee En Qi  ->  LEE En Qi (FIE 63774)  auto  ranks {'S': [772, 0.0, 878], 'J': [162, 7.25, 635]}
-epee-women-592: Ong Annabelle Nhat Anh Thu  ->  ONG Annabelle Nhat Anh Thu (FIE 63775)  auto  ranks {'S': [554, 0.25, 878], 'J': [182, 6.0, 635]}
-epee-women-928: Lee Isabelle Ern Swan  ->  LEE Isabelle Ern Swan (FIE 67868)  auto  ranks {'S': [791, 0.0, 878], 'J': [263, 3.0, 635]}
+epee-women-302: Abdul Rahman Kiria Tikanah  ->  ABDUL RAHMAN Kiria Tikanah (FIE 35271)  auto  ranks {'S': [94, 19.375, 862]}
+epee-women-307: Choong Zi Cheng  ->  CHOONG Zi Cheng (FIE 54317)  auto  ranks {'S': [543, 0.25, 862]}
+epee-women-333: Lim Cheryl  ->  LIM Cheryl (FIE 22920)  auto  ranks {'S': [701, 0.0, 862]}
+epee-women-338: Nor Anuar Filzah Hidayah Binte  ->  NOR ANUAR Filzah Hidayah Binte (FIE 49968)  auto  ranks {'S': [446, 0.625, 862]}
+epee-women-357: Tan Esther  ->  TAN Esther (FIE 54909)  auto  ranks {'S': [161, 10.0, 862]}
+epee-women-388: Koh Elle Meihui  ->  KOH Elle Meihui (FIE 54369)  auto  ranks {'S': [64, 27.5, 862], 'J': [1, 125.0, 635]}
+epee-women-522: Seah Denise Ning Yi  ->  SEAH Denise Ning Yi (FIE 58318)  auto  ranks {'S': [575, 0.0, 862]}
+epee-women-526: Lounis Mariem Maya  ->  LOUNIS Mariem Maya (FIE 57699)  auto  ranks {'S': [808, 0.0, 862], 'J': [195, 4.5, 635]}
+epee-women-591: Lee En Qi  ->  LEE En Qi (FIE 63774)  auto  ranks {'S': [758, 0.0, 862], 'J': [162, 7.25, 635]}
+epee-women-592: Ong Annabelle Nhat Anh Thu  ->  ONG Annabelle Nhat Anh Thu (FIE 63775)  auto  ranks {'S': [544, 0.25, 862], 'J': [182, 6.0, 635]}
+epee-women-928: Lee Isabelle Ern Swan  ->  LEE Isabelle Ern Swan (FIE 67868)  auto  ranks {'S': [773, 0.0, 862], 'J': [263, 3.0, 635]}
 epee-women-960: Chew Lydia Zi Ning  ->  CHEW Lydia Zi Ning (FIE 65025)  auto  ranks {'C': [99, 4.5, 338]}
-epee-women-964: Lim Jade Xiao Xuan  ->  LIM Xiao Xuan Jade (FIE 63471)  auto  ranks {'J': [45, 30.0, 635], 'C': [40, 16.0, 338]}
+epee-women-964: Lim Jade Xiao Xuan  ->  LIM Xiao Xuan Jade (FIE 63471)  auto  ranks {'S': [789, 0.0, 862], 'J': [45, 30.0, 635], 'C': [40, 16.0, 338]}
 foil-men-1063: Freebody Max Tian-Le  ->  FREEBODY MAX TIAN-LE (FIE 66776)  auto  ranks {'J': [320, 1.5, 611], 'C': [84, 6.5, 314]}
 foil-men-1064: Loo Brian Jia Xi  ->  LOO Brian (FIE 63560)  auto  ranks {'J': [557, 0.0, 611]}
 foil-men-1085: Khoo Alvin  ->  KHOO Alvin (FIE 63455)  auto  ranks {'J': [441, 0.25, 611], 'C': [80, 8.0, 314]}
@@ -141,9 +140,9 @@ foil-women-735: Wong Angellena Yan Qi  ->  WONG Angellena Yan Qi (FIE 56878)  au
 foil-women-852: Lam Xin Ying  ->  LAM Xin Ying (FIE 63547)  auto  ranks {'S': [392, 0.375, 616], 'J': [351, 0.25, 530]}
 foil-women-964: Lim Jade Xiao Xuan  ->  LIM Xiao Xuan Jade (FIE 63471)  auto  ranks {'C': [197, 1.0, 278]}
 foil-women-998: Cheng Cleona Yu Han  ->  CHENG Cleona Yu Han (FIE 61117)  auto  ranks {'J': [151, 6.0, 530], 'C': [13, 38.0, 278]}
-sabre-men-1047: Koh Benjamin Wei Zhe  ->  KOH Benjamin Wei Zhe (FIE 65017)  auto  ranks {'S': [449, 0.5, 701], 'J': [128, 9.0, 596]}
-sabre-men-1048: Soliano Cameron Alexander Tan  ->  SOLIANO Cameron Alexander Tan (FIE 64034)  auto  ranks {'J': [186, 5.25, 596], 'C': [147, 3.5, 311]}
-sabre-men-1103: Tan Oliver Jinjie  ->  TAN OLIVER JINJIE (FIE 67403)  auto  ranks {'S': [286, 2.5, 701], 'J': [355, 1.0, 596], 'C': [212, 1.0, 311]}
+sabre-men-1047: Koh Benjamin Wei Zhe  ->  KOH Benjamin Wei Zhe (FIE 65017)  auto  ranks {'S': [453, 0.5, 712], 'J': [128, 9.0, 596]}
+sabre-men-1048: Soliano Cameron Alexander Tan  ->  SOLIANO Cameron Alexander Tan (FIE 64034)  auto  ranks {'S': [704, 0.0, 712], 'J': [186, 5.25, 596], 'C': [147, 3.5, 311]}
+sabre-men-1103: Tan Oliver Jinjie  ->  TAN OLIVER JINJIE (FIE 67403)  auto  ranks {'S': [290, 2.5, 712], 'J': [355, 1.0, 596], 'C': [212, 1.0, 311]}
 sabre-men-1134: Tan Jacob Jae Kijb  ->  TAN Jacob Jae Kijb (FIE 67947)  auto  ranks {'C': [218, 1.0, 311]}
 sabre-men-1303: Rajentheran Kai Seah  ->  RAJENTHERAN Kai Seah (FIE 71460)  auto  ranks {'J': [561, 0.0, 596], 'C': [216, 1.0, 311]}
 sabre-men-1307: Quah Eleazar Yu Ze  ->  QUAH  Eleazar Yu Ze (FIE 71461)  auto  ranks {'J': [414, 0.25, 596], 'C': [291, 0.0, 311]}
@@ -153,35 +152,35 @@ sabre-men-1317: Ooi Terence Zhi Ming  ->  OOI TERENCE ZHI MING (FIE 67996)  auto
 sabre-men-1325: Fwu Zacharias Ding Yi  ->  FWU Zacharias Ding Yi (FIE 71641)  auto  ranks {'J': [594, 0.0, 596], 'C': [290, 0.0, 311]}
 sabre-men-1535: Cheung Ding Kei  ->  CHEUNG Ding Kei  (FIE 71617)  auto  ranks {'C': [231, 0.5, 311]}
 sabre-men-1596: Ko Danyel Xin Jie  ->  KO  Danyel Xin Jie (FIE 71619)  auto  ranks {'C': [294, 0.0, 311]}
-sabre-men-1597: Huang Zhihao  ->  HUANG Zhihao (FIE 71618)  auto  ranks {'C': [305, 0.0, 311]}
-sabre-men-216: Chan Phu Xien  ->  CHAN Phu Xien (FIE 51786)  auto  ranks {'S': [232, 4.25, 701]}
-sabre-men-273: See Jorelle Zhuo Rui  ->  SEE Jorelle Zhuo Rui (FIE 38128)  auto  ranks {'S': [325, 1.75, 701]}
-sabre-men-276: Soh Dickson Ming Hao  ->  SOH Dickson Ming Hao (FIE 56966)  auto  ranks {'S': [242, 4.0, 701]}
-sabre-men-282: Tan Marcus Maximilian  ->  TAN Marcus Maximilian (FIE 54918)  auto  ranks {'S': [269, 3.0, 701]}
-sabre-men-520: Leo Aan Rohan  ->  LEO Aan Rohan (FIE 57706)  auto  ranks {'S': [215, 5.5, 701], 'J': [177, 6.0, 596]}
-sabre-men-634: Lee Herald Lloyd  ->  LEE Herald (FIE 58082)  auto  ranks {'S': [327, 1.75, 701], 'J': [398, 0.25, 596]}
+sabre-men-1597: Huang Zhihao  ->  HUANG Zhihao (FIE 71618)  auto  ranks {'S': [711, 0.0, 712], 'C': [305, 0.0, 311]}
+sabre-men-216: Chan Phu Xien  ->  CHAN Phu Xien (FIE 51786)  auto  ranks {'S': [230, 4.25, 712]}
+sabre-men-273: See Jorelle Zhuo Rui  ->  SEE Jorelle Zhuo Rui (FIE 38128)  auto  ranks {'S': [324, 1.75, 712]}
+sabre-men-276: Soh Dickson Ming Hao  ->  SOH Dickson Ming Hao (FIE 56966)  auto  ranks {'S': [238, 4.0, 712]}
+sabre-men-282: Tan Marcus Maximilian  ->  TAN Marcus Maximilian (FIE 54918)  auto  ranks {'S': [271, 3.0, 712]}
+sabre-men-520: Leo Aan Rohan  ->  LEO Aan Rohan (FIE 57706)  auto  ranks {'S': [210, 5.5, 712], 'J': [177, 6.0, 596]}
+sabre-men-634: Lee Herald Lloyd  ->  LEE Herald (FIE 58082)  auto  ranks {'S': [326, 1.75, 712], 'J': [398, 0.25, 596]}
 sabre-men-641: Ng Roy  ->  NG ROY  (FIE 66652)  auto  ranks {'J': [417, 0.25, 596]}
-sabre-men-689: Low Samuel De Jie  ->  LOW De Jie Samuel (FIE 64097)  auto  ranks {'S': [562, 0.0, 701]}
-sabre-men-775: Ooi Shane Jun Ming  ->  OOI Shane Jun Ming (FIE 60893)  auto  ranks {'S': [278, 3.0, 701], 'J': [130, 8.5, 596]}
+sabre-men-689: Low Samuel De Jie  ->  LOW De Jie Samuel (FIE 64097)  auto  ranks {'S': [560, 0.0, 712]}
+sabre-men-775: Ooi Shane Jun Ming  ->  OOI Shane Jun Ming (FIE 60893)  auto  ranks {'S': [280, 3.0, 712], 'J': [130, 8.5, 596]}
 sabre-men-868: Ng Luke Jun Ming  ->  NG LUKE (FIE 67922)  auto  ranks {'J': [554, 0.0, 596]}
-sabre-men-904: Auw Ashton Sen Hon  ->  AUW Ashton Sen Hon (FIE 64033)  auto  ranks {'S': [309, 2.0, 701], 'J': [124, 9.5, 596]}
+sabre-men-904: Auw Ashton Sen Hon  ->  AUW Ashton Sen Hon (FIE 64033)  auto  ranks {'S': [310, 2.0, 712], 'J': [124, 9.5, 596]}
 sabre-men-959: Yong Leonard  ->  YONG  Leonard (FIE 67948)  auto  ranks {'J': [550, 0.0, 596]}
 sabre-women-1124: Wu Evanna  ->  WU Evanna (FIE 65026)  auto  ranks {'J': [386, 0.25, 513], 'C': [156, 2.0, 293]}
 sabre-women-1383: Fong Wan Tong Kylivian  ->  FONG Wan Tong Kylivian (FIE 71405)  auto  ranks {'J': [506, 0.0, 513], 'C': [224, 0.5, 293]}
 sabre-women-1384: Loh Zyenn Zhi En  ->  LOH Zhi En Zyenn (FIE 71404)  auto  ranks {'J': [510, 0.0, 513], 'C': [277, 0.0, 293]}
 sabre-women-1393: Tay Natalie  ->  TAY Natalie (FIE 71384)  auto  ranks {'J': [509, 0.0, 513], 'C': [214, 1.0, 293]}
-sabre-women-1650: Huang Jiyun  ->  HUANG JIYUN (FIE 67357)  auto  ranks {'S': [353, 0.5, 549], 'J': [272, 2.0, 513], 'C': [98, 6.0, 293]}
-sabre-women-1651: Huang Jiwon  ->  HUANG JIWON (FIE 67356)  auto  ranks {'S': [343, 0.5, 549], 'J': [488, 0.0, 513], 'C': [189, 2.0, 293]}
+sabre-women-1650: Huang Jiyun  ->  HUANG JIYUN (FIE 67357)  auto  ranks {'S': [362, 0.5, 558], 'J': [272, 2.0, 513], 'C': [98, 6.0, 293]}
+sabre-women-1651: Huang Jiwon  ->  HUANG JIWON (FIE 67356)  auto  ranks {'S': [352, 0.5, 558], 'J': [488, 0.0, 513], 'C': [189, 2.0, 293]}
 sabre-women-1652: Muhammed Hafiz Hannah Isabella Binte  ->  MUHAMMED HAFIZ Hannah Isabella Binte (FIE 71383)  auto  ranks {'J': [500, 0.0, 513], 'C': [198, 1.0, 293]}
-sabre-women-349: Siva Kumar Thhivya Ashti  ->  SIVA KUMAR Thhivya Ashti (FIE 43147)  auto  ranks {'S': [198, 5.25, 549]}
-sabre-women-433: Heng Juliet Jie Min  ->  HENG Juliet Jie Min (FIE 51785)  auto  ranks {'S': [50, 33.5, 549]}
-sabre-women-468: Tan Christine Kai Li  ->  TAN Kai Li Christine (FIE 43840)  auto  ranks {'S': [298, 1.0, 549]}
-sabre-women-469: Tan Jermaine Ruo Ting  ->  TAN Jermaine Ruo Ting (FIE 51272)  auto  ranks {'S': [157, 8.0, 549]}
-sabre-women-539: Lim Jae Jia En  ->  LIM Jae Jia En (FIE 57701)  auto  ranks {'S': [203, 5.0, 549], 'J': [122, 9.0, 513]}
-sabre-women-542: Chan Natallie Yin Xin  ->  CHAN Natallie Yin Xin (FIE 57702)  auto  ranks {'S': [263, 2.0, 549], 'J': [134, 8.0, 513]}
-sabre-women-603: Quah Jaida Hao Xun  ->  QUAH Jaida Hao Xun (FIE 57703)  auto  ranks {'S': [297, 1.0, 549], 'J': [123, 9.0, 513]}
-sabre-women-932: Koh Sarah Ya Qi  ->  KOH Sarah Ya Qi (FIE 64035)  auto  ranks {'S': [264, 2.0, 549], 'J': [124, 8.5, 513]}
-sabre-women-985: Wong Nicki En Zhi  ->  WONG Nicki En Zhi (FIE 62429)  auto  ranks {'J': [381, 0.25, 513], 'C': [99, 6.0, 293]}
+sabre-women-349: Siva Kumar Thhivya Ashti  ->  SIVA KUMAR Thhivya Ashti (FIE 43147)  auto  ranks {'S': [194, 5.625, 558]}
+sabre-women-433: Heng Juliet Jie Min  ->  HENG Juliet Jie Min (FIE 51785)  auto  ranks {'S': [46, 36.5, 558]}
+sabre-women-468: Tan Christine Kai Li  ->  TAN Kai Li Christine (FIE 43840)  auto  ranks {'S': [303, 1.0, 558]}
+sabre-women-469: Tan Jermaine Ruo Ting  ->  TAN Jermaine Ruo Ting (FIE 51272)  auto  ranks {'S': [152, 8.0, 558]}
+sabre-women-539: Lim Jae Jia En  ->  LIM Jae Jia En (FIE 57701)  auto  ranks {'S': [202, 5.0, 558], 'J': [122, 9.0, 513]}
+sabre-women-542: Chan Natallie Yin Xin  ->  CHAN Natallie Yin Xin (FIE 57702)  auto  ranks {'S': [268, 2.0, 558], 'J': [134, 8.0, 513]}
+sabre-women-603: Quah Jaida Hao Xun  ->  QUAH Jaida Hao Xun (FIE 57703)  auto  ranks {'S': [302, 1.0, 558], 'J': [123, 9.0, 513]}
+sabre-women-932: Koh Sarah Ya Qi  ->  KOH Sarah Ya Qi (FIE 64035)  auto  ranks {'S': [269, 2.0, 558], 'J': [124, 8.5, 513]}
+sabre-women-985: Wong Nicki En Zhi  ->  WONG Nicki En Zhi (FIE 62429)  auto  ranks {'S': [399, 0.375, 558], 'J': [381, 0.25, 513], 'C': [99, 6.0, 293]}
 
 === NEEDS REVIEW (possible matches, not used) ===
 foil-men-1503: Ng Tristan  ?  TANG Tristan (FIE 60324, score 0.773)
@@ -280,11 +279,11 @@ sabre-men-1810: Lim Ryan (BLD)
 sabre-men-1601: Lin Walter Kieh Yik (GLA)
 sabre-men-1313: Goh Kendrick (BLD)
 sabre-men-1314: Ng Ding Yao ()
-sabre-men-1599: Zulkifli Mohd Ryan Sallehuddin Bin ()
 sabre-men-1787: Ang Kyran Caleb (ABF)
-sabre-men-1310: Chan Kin Hung ()
+sabre-men-1599: Zulkifli Mohd Ryan Sallehuddin Bin ()
 sabre-men-1606: Fong Javier Yu Feng (CCHY)
 sabre-men-650: Ng Palden (GLA)
+sabre-men-1310: Chan Kin Hung ()
 sabre-men-1530: Lau Yin Chit (PFHK)
 sabre-men-1619: Lee Dylan Kai Tze (ASG)
 sabre-men-1706: Tay Elisha Noel (ASG)
@@ -422,6 +421,7 @@ epee-women-590: Harrison Ashley Mae (SGF)
 epee-women-1057: Zhao Zi Cen (CFF)
 epee-women-329: Lee Carol Kai Le (BLD)
 epee-women-1101: Yu Julie (BLD)
+epee-women-327: Lee Michelle Chuan Ling ()
 epee-women-577: Goh Electra (SGF)
 epee-women-850: Li Eileen Ziyan (BLD)
 epee-women-1059: Hong Melody Wan Chun (SGF)
@@ -585,14 +585,14 @@ epee-men-912: Yim Kayden Seo Hee ()
 epee-men-1690: Zheng Bo Fang (BLD)
 epee-men-1835: Leung Chi Un (PRI)
 epee-men-1548: Blin Etienne (SGF)
-epee-men-1263: Lim Maxson Zhengxi (SGF)
 epee-men-1080: Leow Yen Ping Nicklaus ()
+epee-men-1263: Lim Maxson Zhengxi (SGF)
+epee-men-1555: Chiew Bo Lin (SGF)
 epee-men-1549: Teo Asher (IFS)
 epee-men-1271: You Elliot Rui Jie ()
-epee-men-1266: Ng Yong Kiat ()
-epee-men-587: Zhang Dinghao (SGF)
 epee-men-1448: Lew Jayden Bo Xian ()
-epee-men-1555: Chiew Bo Lin (SGF)
+epee-men-587: Zhang Dinghao (SGF)
+epee-men-1266: Ng Yong Kiat ()
 epee-men-1563: Wan Rayvin Xuan Kai (SGF)
 epee-men-1781: Tan Kaiden Jing Le ()
 epee-men-1729: Mohamed Imran Zayn Zachary Khan Bin (IFS)
@@ -618,13 +618,13 @@ epee-men-1853: Koh Eliot Yu Yi ()
 epee-men-1736: Tay Hill (SGF)
 epee-men-1737: Yip Darwin Yi Zhi (SGF)
 epee-men-1735: Mustaffa Kamal Abdul Rauf Bin (SGF)
-epee-men-1696: Eng Sieh Juk (DSF)
-epee-men-1732: Ho Kyne Kai En (IFS)
 epee-men-1733: Nee Ian (CFF)
 epee-men-1734: Teo Lucious (SGF)
+epee-men-1696: Eng Sieh Juk (DSF)
+epee-men-1732: Ho Kyne Kai En (IFS)
 epee-men-1254: Liong Tony Yih Git ()
-epee-men-1079: Huang Oscar ()
 epee-men-1259: Chong De Zhi (CFF)
+epee-men-1079: Huang Oscar ()
 epee-men-1553: Lim Jayden (CCHY)
 epee-men-1554: Mohamad Nizam Naufal Noh Aqasha Bin ()
 epee-men-1262: Chen Yanjia (BLD)
