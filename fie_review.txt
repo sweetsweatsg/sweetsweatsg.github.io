@@ -4,61 +4,58 @@ sabre women cadet: 293 fencers ranked, 8 from Singapore
 sabre men senior: 712 fencers ranked, 13 from Singapore
 sabre men junior: 596 fencers ranked, 14 from Singapore
 sabre men cadet: 311 fencers ranked, 12 from Singapore
-foil women senior: 616 fencers ranked, 12 from Singapore
+foil women senior: 614 fencers ranked, 13 from Singapore
 foil women junior: 530 fencers ranked, 16 from Singapore
 foil women cadet: 278 fencers ranked, 12 from Singapore
-foil men senior: 800 fencers ranked, 17 from Singapore
+foil men senior: 799 fencers ranked, 17 from Singapore
 foil men junior: 611 fencers ranked, 13 from Singapore
 foil men cadet: 314 fencers ranked, 12 from Singapore
 epee women senior: 862 fencers ranked, 13 from Singapore
 epee women junior: 635 fencers ranked, 13 from Singapore
 epee women cadet: 338 fencers ranked, 8 from Singapore
 epee men senior: 1061 fencers ranked, 15 from Singapore
-epee men junior: 740 fencers ranked, 18 from Singapore
-epee men cadet: 333 fencers ranked, 15 from Singapore
+epee men junior: 756 fencers ranked, 15 from Singapore
+epee men cadet: 369 fencers ranked, 15 from Singapore
 
-=== SUMMARY: 161 matched automatically or manually, 1 need your review, 446 have no FIE match ===
+=== SUMMARY: 158 matched automatically or manually, 1 need your review, 449 have no FIE match ===
 
 === MATCHED (check a few by eye) ===
 epee-men-10: Chan Jin Kai  ->  CHAN Jin Kai (FIE 69738)  auto  ranks {'S': [1050, 0.0, 1061]}
 epee-men-100: Sito Jian Tong  ->  SITO Jian Tong (FIE 49018)  auto  ranks {'S': [143, 10.375, 1061]}
 epee-men-103: Sun Cevin Qi  ->  SUN QI Cevin (FIE 59016)  auto  ranks {'S': [508, 0.625, 1061]}
-epee-men-1075: Wang Lucas Hao Bo  ->  WANG Lucas Hao Bo (FIE 71111)  auto  ranks {'J': [393, 1.0, 740], 'C': [82, 6.0, 333]}
-epee-men-1081: Chan Brian Yik How  ->  CHAN Brian Yik How (FIE 67872)  auto  ranks {'J': [621, 0.0, 740], 'C': [94, 5.0, 333]}
-epee-men-1112: Lee Cayden Kai Reng  ->  LEE Cayden Kai Reng (FIE 64674)  auto  ranks {'S': [613, 0.25, 1061], 'J': [551, 0.0, 740]}
-epee-men-1253: Zhang Max Mahe  ->  ZHANG Mahe Max (FIE 71114)  auto  ranks {'C': [245, 0.25, 333]}
-epee-men-1256: Tan Ozil Ziggy Yi Hao  ->  TAN Ozil Ziggy Yi Hao (FIE 71166)  auto  ranks {'C': [168, 2.0, 333]}
-epee-men-1257: Chan Kaiser  ->  CHAN Kaiser (FIE 71164)  auto  ranks {'C': [215, 0.5, 333]}
-epee-men-1260: Kok Kitson Zi Cheng  ->  KOK Kitson Zi Cheng (FIE 71163)  auto  ranks {'J': [602, 0.0, 740], 'C': [179, 2.0, 333]}
-epee-men-1265: Cheong Jing-Yu  ->  CHEONG Jing Yu (FIE 71113)  auto  ranks {'C': [283, 0.0, 333]}
-epee-men-1272: Sng Aiden Rui Yan  ->  SNG Aiden Rui Yan (FIE 71165)  auto  ranks {'C': [269, 0.0, 333]}
-epee-men-1273: Sim Joden Jun Kai  ->  SIM Joden Jun Kai (FIE 71115)  auto  ranks {'C': [163, 2.0, 333]}
-epee-men-1445: Sathiasingam Samuel  ->  SATHIASINGAM Samuel (FIE 71112)  auto  ranks {'C': [80, 8.0, 333]}
-epee-men-1545: Storey Nathan Blake  ->  STOREY Nathan Blake (FIE 72208)  auto  ranks {'C': [312, 0.0, 333]}
-epee-men-1551: Sim Ryan Yi Kai  ->  SIM Ryan Yi Kai (FIE 71123)  auto  ranks {'C': [276, 0.0, 333]}
-epee-men-1571: Lee Cato Jin Heng  ->  LEE Cato Jin Heng (FIE 71273)  auto  ranks {'C': [287, 0.0, 333]}
-epee-men-1663: Chan Nathaniel En Wei  ->  CHAN Nathaniel En Wei (FIE 71170)  auto  ranks {'J': [282, 2.25, 740], 'C': [139, 3.0, 333]}
-epee-men-1691: Wong Lucas Chi Yin  ->  WONG Lucas Chi Yin  (FIE 72207)  auto  ranks {'C': [306, 0.0, 333]}
+epee-men-1075: Wang Lucas Hao Bo  ->  WANG Lucas Hao Bo (FIE 71111)  auto  ranks {'J': [409, 1.0, 756], 'C': [92, 6.0, 369]}
+epee-men-1081: Chan Brian Yik How  ->  CHAN Brian Yik How (FIE 67872)  auto  ranks {'J': [642, 0.0, 756], 'C': [106, 5.0, 369]}
+epee-men-1112: Lee Cayden Kai Reng  ->  LEE Cayden Kai Reng (FIE 64674)  auto  ranks {'S': [613, 0.25, 1061], 'J': [564, 0.0, 756]}
+epee-men-1253: Zhang Max Mahe  ->  ZHANG Mahe Max (FIE 71114)  auto  ranks {'C': [280, 0.25, 369]}
+epee-men-1256: Tan Ozil Ziggy Yi Hao  ->  TAN Ozil Ziggy Yi Hao (FIE 71166)  auto  ranks {'C': [193, 2.0, 369]}
+epee-men-1257: Chan Kaiser  ->  CHAN Kaiser (FIE 71164)  auto  ranks {'C': [251, 0.5, 369]}
+epee-men-1260: Kok Kitson Zi Cheng  ->  KOK Kitson Zi Cheng (FIE 71163)  auto  ranks {'J': [619, 0.0, 756], 'C': [207, 2.0, 369]}
+epee-men-1265: Cheong Jing-Yu  ->  CHEONG Jing Yu (FIE 71113)  auto  ranks {'C': [315, 0.0, 369]}
+epee-men-1272: Sng Aiden Rui Yan  ->  SNG Aiden Rui Yan (FIE 71165)  auto  ranks {'C': [302, 0.0, 369]}
+epee-men-1273: Sim Joden Jun Kai  ->  SIM Joden Jun Kai (FIE 71115)  auto  ranks {'C': [188, 2.0, 369]}
+epee-men-1445: Sathiasingam Samuel  ->  SATHIASINGAM Samuel (FIE 71112)  auto  ranks {'C': [88, 8.0, 369]}
+epee-men-1545: Storey Nathan Blake  ->  STOREY Nathan Blake (FIE 72208)  auto  ranks {'C': [348, 0.0, 369]}
+epee-men-1551: Sim Ryan Yi Kai  ->  SIM Ryan Yi Kai (FIE 71123)  auto  ranks {'C': [309, 0.0, 369]}
+epee-men-1571: Lee Cato Jin Heng  ->  LEE Cato Jin Heng (FIE 71273)  auto  ranks {'C': [319, 0.0, 369]}
+epee-men-1663: Chan Nathaniel En Wei  ->  CHAN Nathaniel En Wei (FIE 71170)  auto  ranks {'J': [294, 2.25, 756], 'C': [161, 3.0, 369]}
+epee-men-1691: Wong Lucas Chi Yin  ->  WONG Lucas Chi Yin  (FIE 72207)  auto  ranks {'C': [342, 0.0, 369]}
 epee-men-18: Cheong Jefferson Jia Hui  ->  CHEONG Jefferson Jia Hui (FIE 36844)  auto  ranks {'S': [937, 0.0, 1061]}
 epee-men-25: Chong Wei Hng  ->  CHONG Wei Hng (FIE 60083)  auto  ranks {'S': [996, 0.0, 1061]}
-epee-men-492: Pang Matthew Alexander Rui-Shen  ->  PANG Matthew Alexander Rui-Shen (FIE 54920)  auto  ranks {'J': [389, 1.0, 740]}
+epee-men-492: Pang Matthew Alexander Rui-Shen  ->  PANG Matthew Alexander Rui-Shen (FIE 54920)  auto  ranks {'J': [405, 1.0, 756]}
 epee-men-53: Lee Samson Mun Hou  ->  LEE Samson Mun Hou (FIE 18264)  auto  ranks {'S': [585, 0.375, 1061]}
 epee-men-54: Lee Simon Renjie  ->  LEE Simon Renjie (FIE 45699)  auto  ranks {'S': [171, 8.0, 1061]}
-epee-men-580: Nua Azanius Hong Wen  ->  NUA Azanius (FIE 64130)  auto  ranks {'S': [644, 0.25, 1061], 'J': [249, 3.0, 740]}
-epee-men-581: Choong Javian Josh  ->  CHOONG Javian Josh (FIE 55893)  auto  ranks {'J': [373, 1.0, 740]}
-epee-men-584: Lim Jonas Yet Thye  ->  LIM Jonas Yet Thye (FIE 55892)  auto  ranks {'J': [617, 0.0, 740]}
-epee-men-585: Lee Benjamin Shijie  ->  LEE Benjamin Shijie (FIE 60950)  auto  ranks {'S': [868, 0.0, 1061], 'J': [243, 3.25, 740]}
-epee-men-612: Kok Kayden Zi Ming  ->  KOK Kayden Zi Ming (FIE 63773)  auto  ranks {'J': [234, 4.0, 740]}
-epee-men-680: Lau David Jia Yang  ->  LAU Jia Yang David (FIE 61368)  auto  ranks {'J': [486, 0.25, 740]}
-epee-men-722: Yang Zhixing  ->  YANG Zhixing (FIE 64101)  auto  ranks {'S': [1020, 0.0, 1061], 'J': [132, 9.0, 740]}
-epee-men-727: Wong Mika Jung Kay  ->  WONG Mika Jung Kay (FIE 62331)  auto  ranks {'J': [280, 2.25, 740]}
-epee-men-755: Wu Zelong  ->  WU Zelong (FIE 62890)  auto  ranks {'J': [625, 0.0, 740]}
+epee-men-580: Nua Azanius Hong Wen  ->  NUA Azanius (FIE 64130)  auto  ranks {'S': [644, 0.25, 1061], 'J': [309, 2.0, 756]}
+epee-men-581: Choong Javian Josh  ->  CHOONG Javian Josh (FIE 55893)  auto  ranks {'J': [386, 1.0, 756]}
+epee-men-585: Lee Benjamin Shijie  ->  LEE Benjamin Shijie (FIE 60950)  auto  ranks {'S': [868, 0.0, 1061], 'J': [291, 2.25, 756]}
+epee-men-612: Kok Kayden Zi Ming  ->  KOK Kayden Zi Ming (FIE 63773)  auto  ranks {'J': [268, 3.0, 756]}
+epee-men-680: Lau David Jia Yang  ->  LAU Jia Yang David (FIE 61368)  auto  ranks {'J': [496, 0.25, 756]}
+epee-men-722: Yang Zhixing  ->  YANG Zhixing (FIE 64101)  auto  ranks {'S': [1020, 0.0, 1061], 'J': [162, 7.0, 756]}
+epee-men-727: Wong Mika Jung Kay  ->  WONG Mika Jung Kay (FIE 62331)  auto  ranks {'J': [293, 2.25, 756]}
 epee-men-80: Ong Azfar Luqman  ->  ONG Azfar Luqman (FIE 54915)  auto  ranks {'S': [240, 5.0, 1061]}
-epee-men-836: Koo Aiden Zheng Tze  ->  KOO Aiden (FIE 64121)  auto  ranks {'J': [239, 3.5, 740]}
+epee-men-836: Koo Aiden Zheng Tze  ->  KOO Aiden (FIE 64121)  auto  ranks {'J': [289, 2.5, 756]}
 epee-men-84: Puah Zee Cher  ->  PUAH Zee Cher (FIE 58351)  auto  ranks {'S': [158, 8.875, 1061]}
-epee-men-891: Chua Immanuel Jun Yi  ->  CHUA Immanuel Jun Yi (FIE 64673)  auto  ranks {'J': [150, 7.25, 740]}
+epee-men-891: Chua Immanuel Jun Yi  ->  CHUA Immanuel Jun Yi (FIE 64673)  auto  ranks {'J': [196, 5.25, 756]}
 epee-men-94: Shee Tim Zhe Guang  ->  SHEE Tim Zhe Guang (FIE 51788)  auto  ranks {'S': [648, 0.25, 1061]}
-epee-men-947: Tham Ethan Yu Kip  ->  THAM Ethan Yu Kip (FIE 68027)  auto  ranks {'J': [377, 1.0, 740]}
 epee-men-97: Sheum Bron Han Shen  ->  SHEUM Bron (FIE 43142)  auto  ranks {'S': [1015, 0.0, 1061]}
 epee-women-1095: Kok Valarie Jing Xuan  ->  KOK Valarie Jing Xuan (FIE 71140)  auto  ranks {'J': [325, 2.0, 635], 'C': [284, 0.0, 338]}
 epee-women-1327: Wat Chok Weng  ->  WAT Chok Weng (FIE 65998)  auto  ranks {'S': [737, 0.0, 862], 'J': [68, 20.5, 635]}
@@ -89,33 +86,33 @@ foil-men-1290: Ho Evan Isaiah  ->  HO Evan Isaiah (FIE 72358)  auto  ranks {'C':
 foil-men-1294: Yao Jeremiah Ziliang  ->  YAO Ziliang Jeremiah (FIE 72420)  auto  ranks {'C': [286, 0.0, 314]}
 foil-men-1296: Tiong Zi Yong  ->  TIONG Zi Yong (FIE 72160)  auto  ranks {'C': [286, 0.0, 314]}
 foil-men-1298: Chen Zhiheng  ->  CHEN ZHIHENG (FIE 70982)  auto  ranks {'J': [525, 0.0, 611], 'C': [252, 0.0, 314]}
-foil-men-146: Chiu Joel Ka Jyn  ->  CHIU Joel Ka Jyn (FIE 45108)  auto  ranks {'S': [518, 0.25, 800]}
+foil-men-134: Au Eong Jonathan Tian Wei  ->  AU EONG Tian Wei Jonathan (FIE 39008)  auto  ranks {'S': [518, 0.25, 799]}
 foil-men-1536: Peh Timothy An Bin  ->  PEH Timothy An Bin (FIE 72397)  auto  ranks {'C': [289, 0.0, 314]}
-foil-men-154: Ho Sean Jia Le  ->  HO Jia Le Sean (FIE 57193)  auto  ranks {'S': [360, 1.125, 800]}
-foil-men-157: Kiew Zephaniah Ian  ->  KIEW Zephaniah Ian (FIE 51418)  auto  ranks {'S': [159, 7.875, 800]}
+foil-men-154: Ho Sean Jia Le  ->  HO Jia Le Sean (FIE 57193)  auto  ranks {'S': [359, 1.125, 799]}
+foil-men-157: Kiew Zephaniah Ian  ->  KIEW Zephaniah Ian (FIE 51418)  auto  ranks {'S': [161, 7.875, 799]}
 foil-men-1586: Gao Zhixuan  ->  GAO Zhixuan (FIE 70985)  auto  ranks {'C': [146, 3.0, 314]}
 foil-men-1688: Wang Wei Zhe  ->  WANG WEI ZHE (FIE 70983)  auto  ranks {'J': [445, 0.25, 611], 'C': [191, 2.0, 314]}
-foil-men-171: Loo Keyon  ->  LOO Keyon (FIE 54223)  auto  ranks {'S': [91, 17.5, 800]}
-foil-men-183: Robson Samuel Elijah  ->  ROBSON Samuel Elijah (FIE 50909)  auto  ranks {'S': [109, 12.875, 800]}
-foil-men-186: Soh Julian Heng Xu  ->  SOH Julian (FIE 54162)  auto  ranks {'S': [342, 1.5, 800]}
-foil-men-191: Tan Raphael Juan Kang  ->  TAN Raphael Juan Kang (FIE 51360)  auto  ranks {'S': [96, 15.75, 800]}
-foil-men-194: Tay Daniel Yee Jye  ->  TAY Daniel Yee Jye (FIE 59659)  auto  ranks {'S': [765, 0.0, 800]}
-foil-men-203: Wee Lionel Yit Hui  ->  WEE Lionel (FIE 51008)  auto  ranks {'S': [722, 0.0, 800]}
-foil-men-207: Yong Caleb  ->  YONG Caleb (FIE 51077)  auto  ranks {'S': [782, 0.0, 800]}
-foil-men-212: Zhang Zhenggang  ->  ZHANG Zhenggang (FIE 27352)  auto  ranks {'S': [734, 0.0, 800]}
-foil-men-502: Neo Tze Yang  ->  NEO Tze Yang (FIE 60387)  auto  ranks {'S': [395, 0.875, 800], 'J': [151, 7.25, 611]}
+foil-men-171: Loo Keyon  ->  LOO Keyon (FIE 54223)  auto  ranks {'S': [86, 19.0, 799]}
+foil-men-183: Robson Samuel Elijah  ->  ROBSON Samuel Elijah (FIE 50909)  auto  ranks {'S': [105, 13.625, 799]}
+foil-men-186: Soh Julian Heng Xu  ->  SOH Julian (FIE 54162)  auto  ranks {'S': [346, 1.5, 799]}
+foil-men-191: Tan Raphael Juan Kang  ->  TAN Raphael Juan Kang (FIE 51360)  auto  ranks {'S': [103, 14.25, 799]}
+foil-men-194: Tay Daniel Yee Jye  ->  TAY Daniel Yee Jye (FIE 59659)  auto  ranks {'S': [774, 0.0, 799]}
+foil-men-203: Wee Lionel Yit Hui  ->  WEE Lionel (FIE 51008)  auto  ranks {'S': [443, 0.5, 799]}
+foil-men-207: Yong Caleb  ->  YONG Caleb (FIE 51077)  auto  ranks {'S': [793, 0.0, 799]}
+foil-men-212: Zhang Zhenggang  ->  ZHANG Zhenggang (FIE 27352)  auto  ranks {'S': [736, 0.0, 799]}
+foil-men-502: Neo Tze Yang  ->  NEO Tze Yang (FIE 60387)  auto  ranks {'S': [358, 1.125, 799], 'J': [151, 7.25, 611]}
 foil-men-605: Cheng Darius Yu Bin  ->  CHENG Darius Yu Bin (FIE 57708)  auto  ranks {'J': [176, 5.5, 611]}
-foil-men-606: Tan Le Kai  ->  TAN  Le Kai (FIE 60379)  auto  ranks {'S': [479, 0.25, 800], 'J': [360, 1.0, 611]}
+foil-men-606: Tan Le Kai  ->  TAN  Le Kai (FIE 60379)  auto  ranks {'S': [445, 0.5, 799], 'J': [360, 1.0, 611]}
 foil-men-610: Yip Nathan Tzeng Loen  ->  YIP Nathan Tzeng Loen (FIE 60384)  auto  ranks {'J': [395, 0.5, 611]}
-foil-men-710: Tan Ye Kai  ->  TAN Ye Kai (FIE 60363)  auto  ranks {'S': [666, 0.0, 800]}
-foil-men-732: Tang Tristan Zheng Jun  ->  TANG Tristan (FIE 60324)  auto  ranks {'S': [658, 0.0, 800]}
+foil-men-710: Tan Ye Kai  ->  TAN Ye Kai (FIE 60363)  auto  ranks {'S': [665, 0.0, 799]}
+foil-men-732: Tang Tristan Zheng Jun  ->  TANG Tristan (FIE 60324)  auto  ranks {'S': [658, 0.0, 799]}
 foil-men-733: Lee Thaddaeus Ted  ->  LEE Thaddaeus Ted (FIE 60380)  auto  ranks {'J': [336, 1.25, 611]}
-foil-men-747: Lim Shawn  ->  LIM Shawn (FIE 63534)  auto  ranks {'S': [691, 0.0, 800]}
-foil-men-840: Lee Jovan Kai Wen  ->  LEE JOVAN KAI WEN (FIE 66777)  auto  ranks {'S': [672, 0.0, 800], 'J': [323, 1.5, 611]}
+foil-men-747: Lim Shawn  ->  LIM Shawn (FIE 63534)  auto  ranks {'S': [687, 0.0, 799]}
+foil-men-840: Lee Jovan Kai Wen  ->  LEE JOVAN KAI WEN (FIE 66777)  auto  ranks {'S': [671, 0.0, 799], 'J': [323, 1.5, 611]}
 foil-men-956: Tan Matthew Kai Chen  ->  TAN Matthew Kai Chen (FIE 70984)  auto  ranks {'J': [545, 0.0, 611], 'C': [144, 3.0, 314]}
 foil-women-1364: Zhang Linao  ->  ZHANG Linao (FIE 71206)  auto  ranks {'J': [436, 0.0, 530], 'C': [173, 2.0, 278]}
 foil-women-1366: Lu Ke Chen  ->  LU Ke Chen (FIE 69559)  auto  ranks {'J': [250, 2.25, 530], 'C': [57, 10.0, 278]}
-foil-women-1369: Liu Yihan  ->  LIU Yihan (FIE 63557)  auto  ranks {'J': [308, 1.0, 530], 'C': [129, 4.0, 278]}
+foil-women-1369: Liu Yihan  ->  LIU Yihan (FIE 63557)  auto  ranks {'S': [601, 0.0, 614], 'J': [308, 1.0, 530], 'C': [129, 4.0, 278]}
 foil-women-1372: Ng Anya  ->  NG Anya (FIE 66308)  auto  ranks {'J': [494, 0.0, 530], 'C': [166, 2.0, 278]}
 foil-women-1466: Zhu Taile  ->  ZHU Taile (FIE 66303)  auto  ranks {'J': [516, 0.0, 530], 'C': [270, 0.0, 278]}
 foil-women-1493: Chen Hillary Leyou  ->  CHEN Hillary Leyou (FIE 70988)  auto  ranks {'J': [441, 0.0, 530], 'C': [225, 0.0, 278]}
@@ -123,21 +120,21 @@ foil-women-1644: Wei Phoebe Yi Yi  ->  WEI Yi Yi Phoebe (FIE 72399)  auto  ranks
 foil-women-1646: Xia Zixin  ->  XIA Zixin (FIE 70989)  auto  ranks {'J': [475, 0.0, 530], 'C': [233, 0.0, 278]}
 foil-women-1647: Koh Yu Yi  ->  KOH Yu Yi (FIE 72398)  auto  ranks {'C': [189, 1.0, 278]}
 foil-women-1712: Freebody Anneliese En-Le  ->  FREEBODY Anneliese En-Le (FIE 72400)  auto  ranks {'C': [277, 0.0, 278]}
-foil-women-374: Berthier Amita Nicole  ->  BERTHIER Amita (FIE 33614)  auto  ranks {'S': [67, 23.5, 616]}
-foil-women-379: Cheung Kemei  ->  CHEUNG Kemei (FIE 49970)  auto  ranks {'S': [85, 18.5, 616]}
-foil-women-386: Huang Melanie Xinyi  ->  HUANG Melanie Xinyi (FIE 38911)  auto  ranks {'S': [545, 0.0, 616]}
-foil-women-399: Ng Chloe Wanyi  ->  NG Chloe Wanyi (FIE 48972)  auto  ranks {'S': [147, 8.0, 616]}
-foil-women-406: Seet Tiffany He Yun  ->  SEET Tiffany (FIE 51377)  auto  ranks {'S': [589, 0.0, 616]}
-foil-women-418: Wong Maxine Jie Xin  ->  WONG Maxine Jie Xin (FIE 33825)  auto  ranks {'S': [81, 20.0, 616]}
-foil-women-420: Wong Tatiana Yu Rong  ->  WONG Tatiana Yu Rong (FIE 33609)  auto  ranks {'S': [394, 0.375, 616]}
-foil-women-532: Mohammad Fadly Nabihah Raiedah Binte  ->  MOHAMMAD FADLY Nabihah Raiedah (FIE 54916)  auto  ranks {'S': [191, 5.625, 616], 'J': [69, 20.5, 530]}
+foil-women-374: Berthier Amita Nicole  ->  BERTHIER Amita (FIE 33614)  auto  ranks {'S': [70, 21.5, 614]}
+foil-women-379: Cheung Kemei  ->  CHEUNG Kemei (FIE 49970)  auto  ranks {'S': [87, 17.5, 614]}
+foil-women-386: Huang Melanie Xinyi  ->  HUANG Melanie Xinyi (FIE 38911)  auto  ranks {'S': [547, 0.0, 614]}
+foil-women-399: Ng Chloe Wanyi  ->  NG Chloe Wanyi (FIE 48972)  auto  ranks {'S': [146, 8.25, 614]}
+foil-women-418: Wong Maxine Jie Xin  ->  WONG Maxine Jie Xin (FIE 33825)  auto  ranks {'S': [80, 19.0, 614]}
+foil-women-420: Wong Tatiana Yu Rong  ->  WONG Tatiana Yu Rong (FIE 33609)  auto  ranks {'S': [398, 0.375, 614]}
+foil-women-479: Yeo Jazlyn Siok Chin  ->  YEO Jazlyn Siok Chin  (FIE 56970)  auto  ranks {'S': [608, 0.0, 614]}
+foil-women-532: Mohammad Fadly Nabihah Raiedah Binte  ->  MOHAMMAD FADLY Nabihah Raiedah (FIE 54916)  auto  ranks {'S': [198, 5.375, 614], 'J': [69, 20.5, 530]}
 foil-women-533: Soh Trina  ->  SOH Trina (FIE 57014)  auto  ranks {'J': [520, 0.0, 530]}
-foil-women-594: Tang Daniella Weng Yan  ->  TANG Daniella Weng Yan (FIE 53446)  auto  ranks {'S': [305, 1.5, 616], 'J': [22, 43.5, 530]}
-foil-women-595: Lee Stephanie Tingyi  ->  LEE Stephanie Tingyi (FIE 57125)  auto  ranks {'S': [306, 1.375, 616], 'J': [132, 8.0, 530]}
+foil-women-594: Tang Daniella Weng Yan  ->  TANG Daniella Weng Yan (FIE 53446)  auto  ranks {'S': [320, 1.25, 614], 'J': [22, 43.5, 530]}
+foil-women-595: Lee Stephanie Tingyi  ->  LEE Stephanie Tingyi (FIE 57125)  auto  ranks {'S': [295, 1.625, 614], 'J': [132, 8.0, 530]}
 foil-women-599: Sita Naidu Maaravis  ->  SITA NAIDU Maaravis (FIE 57056)  auto  ranks {'J': [482, 0.0, 530]}
 foil-women-600: Koh Gianna Shao Yuan  ->  KOH Shao Yuan Gianna (FIE 57055)  auto  ranks {'J': [479, 0.0, 530]}
-foil-women-735: Wong Angellena Yan Qi  ->  WONG Angellena Yan Qi (FIE 56878)  auto  ranks {'S': [401, 0.25, 616], 'J': [85, 16.0, 530]}
-foil-women-852: Lam Xin Ying  ->  LAM Xin Ying (FIE 63547)  auto  ranks {'S': [392, 0.375, 616], 'J': [351, 0.25, 530]}
+foil-women-735: Wong Angellena Yan Qi  ->  WONG Angellena Yan Qi (FIE 56878)  auto  ranks {'S': [405, 0.25, 614], 'J': [85, 16.0, 530]}
+foil-women-852: Lam Xin Ying  ->  LAM Xin Ying (FIE 63547)  auto  ranks {'S': [395, 0.375, 614], 'J': [351, 0.25, 530]}
 foil-women-964: Lim Jade Xiao Xuan  ->  LIM Xiao Xuan Jade (FIE 63471)  auto  ranks {'C': [197, 1.0, 278]}
 foil-women-998: Cheng Cleona Yu Han  ->  CHENG Cleona Yu Han (FIE 61117)  auto  ranks {'J': [151, 6.0, 530], 'C': [13, 38.0, 278]}
 sabre-men-1047: Koh Benjamin Wei Zhe  ->  KOH Benjamin Wei Zhe (FIE 65017)  auto  ranks {'S': [453, 0.5, 712], 'J': [128, 9.0, 596]}
@@ -241,8 +238,8 @@ sabre-men-224: Dan Wei Zuo ()
 sabre-men-248: Lim Emmanuel Ern (ASG)
 sabre-men-844: Lee Dylan Jia Cheng (HAN)
 sabre-men-1049: Wong Keagan Zhi Xian (ABF)
-sabre-men-1046: Lian Marcus Kang Jing (GLA)
 sabre-men-219: Chew Jun Chen (CFF)
+sabre-men-1046: Lian Marcus Kang Jing (GLA)
 sabre-men-1600: Tan Linus Wei Hong (SSP)
 sabre-men-272: Saharudin Ahmad Huzaifah Bin (CFF)
 sabre-men-1116: Tan Gilbert Hong Hao (ASG)
@@ -258,10 +255,10 @@ sabre-men-790: Xue Keming (GLA)
 sabre-men-489: Lee Isaac Atticus (MDF)
 sabre-men-285: Tan Lucas Wei Feng ()
 sabre-men-511: Wei Josiah Kai Liang (ASG)
-sabre-men-228: Gan Jerome (BLD)
 sabre-men-1705: Xia Yicheng (ASG)
-sabre-men-1821: Poon Chee Yean (ASG)
 sabre-men-1598: Lam Lucas Zhen Hang (ASG)
+sabre-men-1821: Poon Chee Yean (ASG)
+sabre-men-228: Gan Jerome (BLD)
 sabre-men-281: Tan Kah Hong (DPF)
 sabre-men-846: Che Kaden (BLD)
 sabre-men-1436: O'Cinneide Hugh Kazuma ()
@@ -306,7 +303,7 @@ sabre-men-1602: Ben Ghazali Raiz Aziq (CCHY)
 sabre-men-1604: Manopo Castiel (CCHY)
 sabre-men-1608: Mohd Khairulnizam Adam Mukhriz Bin ()
 foil-women-381: Chia Halyn Hin Teng (IFS)
-foil-women-479: Yeo Jazlyn Siok Chin (SPA)
+foil-women-406: Seet Tiffany He Yun (BLD)
 foil-women-1525: Dorsey Jenny (IFS)
 foil-women-1368: Rajic Ariella Ivania (IFS)
 foil-women-897: Tan Alyssa Si En (IFS)
@@ -320,12 +317,12 @@ foil-women-1713: Hoo Cara Yu Tian (BLD)
 foil-women-1769: Chan Laura ()
 foil-women-1072: Yeow Darlyn Ashley En Qi ()
 foil-women-1491: Chan Kristen Faith Juk Sim (ZFF)
-foil-women-1767: Lui Natalie (ZFF)
 foil-women-873: Li Yingqi Delphine ()
+foil-women-1767: Lui Natalie (ZFF)
 foil-women-1715: Li Qingyi (ABF)
 foil-women-1424: Sheng Chuxi (IFS)
-foil-women-1330: Liew Grace Hui En ()
 foil-women-1352: Teo Jia Xuan ()
+foil-women-1330: Liew Grace Hui En ()
 foil-women-1118: Marcel Vu Elisa Linh An Nathalie ()
 foil-women-1492: Xie Amanda Wen Li (ZFF)
 foil-women-1770: Francis Yvaine Marie ()
@@ -341,7 +338,7 @@ foil-women-1472: Emelia Mei Allcard ()
 foil-women-1467: Yuan Zi Xuan (ZFF)
 foil-women-1454: Lee Skyler En (SPA)
 foil-women-1377: Tan Janice Zi Jun ()
-foil-men-134: Au Eong Jonathan Tian Wei (BLD)
+foil-men-146: Chiu Joel Ka Jyn (CFF)
 foil-men-1288: Lee Asthon Wen Qi (BLD)
 foil-men-145: Chin Chun Wai (IFS)
 foil-men-1284: Rajic Rafael Franco (IFS)
@@ -349,8 +346,8 @@ foil-men-495: Du Yun Tao (IFS)
 foil-men-1062: Wang Yuzhou (BLD)
 foil-men-198: Teoh Richard Bryan Chern-Yao (BLD)
 foil-men-1840: Yoong Hans Wei Shen ()
-foil-men-505: Huang Lemuel Jing Yao (BLD)
 foil-men-1433: Chang Sean Keng Weng (ZFF)
+foil-men-505: Huang Lemuel Jing Yao (BLD)
 foil-men-1143: Han Jiayi (ABF)
 foil-men-163: Lim Jonathan Tzien Yih (ZFF)
 foil-men-1827: Yu Bosco ()
@@ -513,6 +510,7 @@ epee-men-1844: Mohsen Mahmoud (CAP)
 epee-men-77: Ng Ting Hin (PFHK)
 epee-men-1833: Gharib Fouad (CAP)
 epee-men-21: Chia Thadeus Juay Che (IFS)
+epee-men-584: Lim Jonas Yet Thye (SGF)
 epee-men-1131: Teng Fei (SGF)
 epee-men-547: Yoon Glenn Jin Hon (DPF)
 epee-men-44: Kok Kieron Zi Hua (DPF)
@@ -523,6 +521,7 @@ epee-men-33: Foong Isaac Hao Han (ABF)
 epee-men-98: Sim Timothy Shao Xun (SGF)
 epee-men-1430: Tan Jing Yi (CFF)
 epee-men-548: Ong Jee Ken (IFS)
+epee-men-947: Tham Ethan Yu Kip ()
 epee-men-953: Goh Ting Ann (SGF)
 epee-men-1258: Duran Dylan Kaiden Papa (SGF)
 epee-men-768: Lim Andrew Zee Ho (SPA)
@@ -558,6 +557,7 @@ epee-men-34: Gng Kai Xuan (BLD)
 epee-men-29: Dembitz Mark (MDF)
 epee-men-1671: Low Charles (IFS)
 epee-men-74: Ng Ezekiel Shi Jie (DPF)
+epee-men-755: Wu Zelong (BLD)
 epee-men-55: Lee Thomas Tong Kai (LGF)
 epee-men-565: Heng Gerard Michael Yi Tong (DSF)
 epee-men-125: Wu Alvin (BLD)
@@ -585,14 +585,14 @@ epee-men-912: Yim Kayden Seo Hee ()
 epee-men-1690: Zheng Bo Fang (BLD)
 epee-men-1835: Leung Chi Un (PRI)
 epee-men-1548: Blin Etienne (SGF)
-epee-men-1263: Lim Maxson Zhengxi (SGF)
 epee-men-1080: Leow Yen Ping Nicklaus ()
+epee-men-1263: Lim Maxson Zhengxi (SGF)
+epee-men-1555: Chiew Bo Lin (SGF)
 epee-men-1549: Teo Asher (IFS)
 epee-men-1271: You Elliot Rui Jie ()
-epee-men-1266: Ng Yong Kiat ()
-epee-men-587: Zhang Dinghao (SGF)
 epee-men-1448: Lew Jayden Bo Xian ()
-epee-men-1555: Chiew Bo Lin (SGF)
+epee-men-587: Zhang Dinghao (SGF)
+epee-men-1266: Ng Yong Kiat ()
 epee-men-1563: Wan Rayvin Xuan Kai (SGF)
 epee-men-1781: Tan Kaiden Jing Le ()
 epee-men-1729: Mohamed Imran Zayn Zachary Khan Bin (IFS)
@@ -618,13 +618,13 @@ epee-men-1853: Koh Eliot Yu Yi ()
 epee-men-1736: Tay Hill (SGF)
 epee-men-1737: Yip Darwin Yi Zhi (SGF)
 epee-men-1735: Mustaffa Kamal Abdul Rauf Bin (SGF)
-epee-men-1696: Eng Sieh Juk (DSF)
-epee-men-1732: Ho Kyne Kai En (IFS)
 epee-men-1733: Nee Ian (CFF)
 epee-men-1734: Teo Lucious (SGF)
+epee-men-1696: Eng Sieh Juk (DSF)
+epee-men-1732: Ho Kyne Kai En (IFS)
 epee-men-1254: Liong Tony Yih Git ()
-epee-men-1079: Huang Oscar ()
 epee-men-1259: Chong De Zhi (CFF)
+epee-men-1079: Huang Oscar ()
 epee-men-1553: Lim Jayden (CCHY)
 epee-men-1554: Mohamad Nizam Naufal Noh Aqasha Bin ()
 epee-men-1262: Chen Yanjia (BLD)
